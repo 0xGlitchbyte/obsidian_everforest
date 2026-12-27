@@ -560,8 +560,8 @@ body strong {
 }
 
 /* 4.3. Empty state */
-.empty-state-container:hover {
-  background-color: var(--background-secondary-alt);
+.empty-state-action:hover {
+  background-color: var(--background-modifier-hover);
   border-color: var(--interactive-accent);
 }
 
